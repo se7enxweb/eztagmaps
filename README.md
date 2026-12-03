@@ -11,3 +11,5 @@ This extension builds on the eZTags extension.
 5. Optionally, adapt the width and/or height settings.
 
 The map automatically sizes to fit the tagged locations.
+
+**Official status:** Officially Approved for Exponential 6.
